@@ -126,8 +126,8 @@ pcap-arsenal/
 
 1. **Clone the repo**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/pcap-arsenal.git
-   cd pcap-arsenal
+   git clone https://github.com/dheeraj-jayaswal/.pcap-Arsenal.git
+   cd .pcap-Arsenal
    ```
 
 2. **Open any .pcap file in Wireshark**
